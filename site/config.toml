@@ -23,11 +23,16 @@ author = "Researcher"
 enable_katex = true
 agent_endpoint = ""
 topic_tree = [
+  { id = "agents", label = "智能体与技能图谱", children = [{ tag = "llm-agents", children = [{ tag = "skill-graphs" }] }, { tag = "ontology" }, { tag = "formal-verification" }] },
   { id = "learning", label = "学习与决策", children = [{ tag = "reinforcement-learning", children = [{ tag = "skill-discovery" }] }] },
   { id = "abstraction", label = "表示与抽象", children = [{ tag = "behavioral-equivalence" }] },
 ]
 
 [extra.tag_labels]
+llm-agents = "智能体"
+skill-graphs = "技能图谱"
+ontology = "本体建模"
+formal-verification = "形式化验证"
 reinforcement-learning = "强化学习"
 skill-discovery = "技能发现"
 behavioral-equivalence = "行为等价"
