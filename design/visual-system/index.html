@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-grid="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究手记 · ZEN 视觉系统</title>
+<link rel="stylesheet" href="../../site/static/zen.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#top"><span aria-hidden="true">/</span> Research Blog</a>
+  <nav aria-label="方案目录">
+    <a href="#key-visual">主视觉</a>
+    <a href="#foundation">色彩与版式</a>
+    <a href="#covers">系列封面</a>
+    <a href="#reading">阅读示例</a>
+  </nav>
+  <div class="header-actions">
+    <button type="button" id="grid-toggle" aria-pressed="false" aria-label="显示 12 栏网格参考线"><i class="grid-dot" aria-hidden="true"></i><span>网格</span></button>
+    <button type="button" id="theme" aria-label="切换暖纸白浅色预览">◐ <span>暖纸白</span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section id="key-visual" class="intro">
+    <p class="lead-note">ZEN 共用设计语言与平面规范。<a href="../../ZEN.md">查看唯一参数源 ZEN.md ↗</a> · <a href="typst/blog-diagram.typ" download>下载基础 Typst 模板 ↗</a></p>
+    <div class="section-meta">
+      <p class="eyebrow"><span>01 /</span> 主视觉与构图母题</p>
+      <p class="eyebrow-en">KEY VISUAL · 4 : 8 ASYMMETRIC GRID</p>
+    </div>
+
+    <figure class="poster-frame">
+      <svg class="poster-svg" viewBox="0 0 728 404" role="img" aria-label="研究手记主视觉海报：左侧为 4 栏版心与完备性定理，右侧为语义模型圆域与有限证明方格通过陶土红等价轴相连">
+        <defs>
+          <filter id="paperGrain" x="0" y="0" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="n"/>
+            <feColorMatrix type="saturate" values="0" in="n"/>
+          </filter>
+          <pattern id="microDot" width="14" height="14" patternUnits="userSpaceOnUse">
+            <circle cx="7" cy="7" r="0.65" fill="var(--surface-4)" opacity="0.45"/>
+          </pattern>
+        </defs>
+        <rect width="728" height="404" fill="var(--surface-0)"/>
+        <rect x="240" y="38" width="464" height="334" fill="url(#microDot)" opacity="0.28"/>
+        <rect width="728" height="404" filter="url(#paperGrain)" opacity="0.03" pointer-events="none"/>
+
+        <g stroke="var(--surface-4)" stroke-width="0.7" fill="none" opacity="0.8">
+          <path d="M14 22 V14 H22 M706 14 H714 V22 M14 382 V390 H22 M706 390 H714 V382"/>
+        </g>
+        <g stroke="var(--surface-3)" stroke-width="0.8">
+          <line x1="24" y1="38" x2="704" y2="38"/>
+          <line x1="24" y1="372" x2="704" y2="372"/>
+          <line x1="240" y1="38" x2="240" y2="372"/>
+        </g>
+
+        <g font-family="var(--font-mono)" font-size="8.5" letter-spacing="0.12em" fill="var(--text-muted)">
+          <text x="24" y="29">01 / 研究手记</text>
+          <text x="472" y="29" text-anchor="middle">图版 I · 语义与证明 · PLATE I</text>
+          <text x="704" y="29" text-anchor="end">1040 · 700 · 8PX</text>
+        </g>
+
+        <g>
+          <line x1="24" y1="84" x2="104" y2="84" stroke="var(--surface-3)" stroke-width="0.7"/>
+          <circle cx="24" cy="84" r="1.6" fill="var(--text-muted)"/>
+          <circle cx="104" cy="84" r="1.6" fill="var(--text-muted)"/>
+          <line x1="56" y1="62" x2="39" y2="105" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round"/>
+          <text x="64" y="79" font-family="var(--font-mono)" font-size="8" fill="var(--text-muted)" letter-spacing="0.08em">68° / MARK</text>
+
+          <text x="24" y="156" font-family="var(--font-sans)" font-size="31" font-weight="600" letter-spacing="-0.025em" fill="var(--text-primary)">研究手记</text>
+          <text x="25" y="176" font-family="var(--font-mono)" font-size="9.5" letter-spacing="0.24em" fill="var(--text-muted)">RESEARCH BLOG</text>
+          <line x1="24" y1="194" x2="136" y2="194" stroke="var(--surface-3)" stroke-width="0.8"/>
+
+          <text x="24" y="232" font-family="Cambria Math, STIX Two Math, Georgia, serif" font-size="21" fill="var(--text-primary)">
+            <tspan>Γ ⊨ φ </tspan><tspan fill="var(--accent)">⟺</tspan><tspan> Γ ⊢ φ</tspan>
+          </text>
+          <text x="24" y="255" font-family="var(--font-sans)" font-size="11" fill="var(--text-secondary)">语义模型与有限证明相互对应。</text>
+          <text x="24" y="274" font-family="var(--font-serif)" font-style="italic" font-size="9.5" fill="var(--text-muted)">Wir müssen wissen.</text>
+          <text x="24" y="288" font-family="var(--font-serif)" font-style="italic" font-size="9.5" fill="var(--text-muted)">Wir werden wissen.</text>
+
+          <line x1="24" y1="312" x2="220" y2="312" stroke="var(--surface-3)" stroke-width="0.7"/>
+          <g font-size="9" fill="var(--text-muted)">
+            <text x="24" y="330" font-family="var(--font-sans)">色彩基准</text>
+            <text x="220" y="330" text-anchor="end" font-family="var(--font-mono)" fill="var(--text-secondary)">墨黑 · 暖纸 · 陶土红</text>
+            <text x="24" y="346" font-family="var(--font-sans)">图形线宽</text>
+            <text x="220" y="346" text-anchor="end" font-family="var(--font-mono)" fill="var(--text-secondary)">0.6 PT / 1.0 PT</text>
+            <text x="24" y="362" font-family="var(--font-sans)">红占比上限</text>
+            <text x="220" y="362" text-anchor="end" font-family="var(--font-mono)" fill="var(--accent)">≤ 3.0%</text>
+          </g>
+        </g>
+
+        <g>
+          <line x1="256" y1="205" x2="688" y2="205" stroke="var(--surface-3)" stroke-width="0.65" stroke-dasharray="2 4"/>
+          <line x1="364" y1="62" x2="364" y2="346" stroke="var(--surface-3)" stroke-width="0.6" stroke-dasharray="2 4"/>
+          <line x1="580" y1="62" x2="580" y2="346" stroke="var(--surface-3)" stroke-width="0.6" stroke-dasharray="2 4"/>
+
+          <text x="364" y="70" text-anchor="middle" font-family="var(--font-sans)" font-size="10" font-weight="500" fill="var(--text-secondary)">语义模型域 · Γ ⊨ φ</text>
+          <text x="364" y="83" text-anchor="middle" font-family="var(--font-mono)" font-size="7.8" letter-spacing="0.14em" fill="var(--text-muted)">MODEL SPACE M(Γ)</text>
+          <text x="580" y="70" text-anchor="middle" font-family="var(--font-sans)" font-size="10" font-weight="500" fill="var(--text-secondary)">有限证明格 · Γ ⊢ φ</text>
+          <text x="580" y="83" text-anchor="middle" font-family="var(--font-mono)" font-size="7.8" letter-spacing="0.14em" fill="var(--text-muted)">FINITE PROOF LATTICE</text>
+
+          <g fill="none">
+            <circle cx="364" cy="205" r="102" stroke="var(--surface-3)" stroke-width="0.6" stroke-dasharray="3 5"/>
+            <circle cx="364" cy="205" r="84" stroke="var(--surface-4)" stroke-width="0.9"/>
+            <circle cx="364" cy="205" r="61" stroke="var(--surface-3)" stroke-width="0.65"/>
+            <circle cx="364" cy="205" r="39" stroke="var(--text-primary)" stroke-width="0.9" opacity="0.68"/>
+            <circle cx="364" cy="205" r="20" stroke="var(--text-muted)" stroke-width="0.6" opacity="0.7"/>
+            <ellipse cx="364" cy="205" rx="92" ry="34" transform="rotate(-24 364 205)" stroke="var(--text-secondary)" stroke-width="0.65" stroke-dasharray="2.5 3.5" opacity="0.65"/>
+            <g stroke="var(--text-muted)" stroke-width="0.65" opacity="0.65">
+              <line x1="364" y1="117" x2="364" y2="125"/><line x1="364" y1="285" x2="364" y2="293"/>
+              <line x1="276" y1="205" x2="284" y2="205"/><line x1="444" y1="205" x2="452" y2="205"/>
+              <line x1="302" y1="143" x2="307" y2="148"/><line x1="421" y1="262" x2="426" y2="267"/>
+              <line x1="421" y1="148" x2="426" y2="143"/><line x1="302" y1="267" x2="307" y2="262"/>
+            </g>
+            <circle cx="316" cy="136" r="3.2" fill="var(--surface-0)" stroke="var(--text-primary)" stroke-width="0.9"/>
+            <circle cx="294" cy="237" r="2.8" fill="var(--surface-0)" stroke="var(--text-secondary)" stroke-width="0.85"/>
+            <circle cx="404" cy="276" r="3.2" fill="var(--surface-0)" stroke="var(--text-primary)" stroke-width="0.9"/>
+          </g>
+          <g font-family="var(--font-mono)" font-size="8" fill="var(--text-muted)">
+            <text x="299" y="132">m₁</text><text x="275" y="242">m₂</text><text x="411" y="283">m₃</text>
+          </g>
+
+          <g fill="none">
+            <rect x="490" y="115" width="180" height="180" stroke="var(--surface-3)" stroke-width="0.6" stroke-dasharray="3 5"/>
+            <rect x="506" y="131" width="148" height="148" stroke="var(--surface-4)" stroke-width="0.9"/>
+            <rect x="526" y="151" width="108" height="108" stroke="var(--surface-3)" stroke-width="0.65"/>
+            <path d="M500 137 V125 H512 M648 125 H660 V137 M500 273 V285 H512 M648 285 H660 V273" stroke="var(--text-muted)" stroke-width="0.7" opacity="0.75"/>
+            <path d="M540 151 V167 M568 151 V167 M614 151 V167" stroke="var(--text-muted)" stroke-width="0.7"/>
+            <line x1="532" y1="167" x2="576" y2="167" stroke="var(--text-primary)" stroke-width="0.95" opacity="0.85"/>
+            <line x1="600" y1="167" x2="628" y2="167" stroke="var(--text-primary)" stroke-width="0.95" opacity="0.85"/>
+            <path d="M554 167 V183 M614 167 V183" stroke="var(--text-secondary)" stroke-width="0.8"/>
+            <line x1="544" y1="183" x2="622" y2="183" stroke="var(--text-primary)" stroke-width="1.05" opacity="0.9"/>
+            <line x1="580" y1="183" x2="580" y2="195" stroke="var(--text-primary)" stroke-width="0.95"/>
+            <rect x="537.5" y="148.5" width="5" height="5" fill="var(--surface-0)" stroke="var(--text-primary)" stroke-width="0.85"/>
+            <rect x="565.5" y="148.5" width="5" height="5" fill="var(--surface-0)" stroke="var(--text-primary)" stroke-width="0.85"/>
+            <rect x="611.5" y="148.5" width="5" height="5" fill="var(--surface-0)" stroke="var(--text-primary)" stroke-width="0.85"/>
+            <line x1="540" y1="234" x2="620" y2="234" stroke="var(--surface-3)" stroke-width="0.75"/>
+            <line x1="540" y1="234" x2="594" y2="234" stroke="var(--text-secondary)" stroke-width="1.2"/>
+            <line x1="540" y1="246" x2="620" y2="246" stroke="var(--surface-3)" stroke-width="0.75"/>
+            <line x1="540" y1="246" x2="578" y2="246" stroke="var(--text-secondary)" stroke-width="1.2"/>
+            <line x1="540" y1="258" x2="620" y2="258" stroke="var(--surface-3)" stroke-width="0.75"/>
+            <line x1="540" y1="258" x2="610" y2="258" stroke="var(--text-secondary)" stroke-width="1.2"/>
+          </g>
+          <g font-family="var(--font-mono)" font-size="7.8" fill="var(--text-muted)">
+            <text x="536" y="143">γ₁</text><text x="564" y="143">γ₂</text><text x="610" y="143">γ₃</text>
+            <text x="626" y="237">01</text><text x="626" y="249">02</text><text x="626" y="261">03</text>
+          </g>
+
+          <g>
+            <line x1="364" y1="205" x2="580" y2="205" stroke="var(--accent)" stroke-width="1.45"/>
+            <circle cx="364" cy="205" r="12" fill="none" stroke="var(--accent)" stroke-width="0.75" opacity="0.45"/>
+            <circle cx="364" cy="205" r="6" fill="var(--surface-0)" stroke="var(--accent)" stroke-width="1.15"/>
+            <circle cx="364" cy="205" r="2.3" fill="var(--accent)"/>
+            <rect x="569" y="194" width="22" height="22" fill="none" stroke="var(--accent)" stroke-width="0.75" opacity="0.45"/>
+            <rect x="574" y="199" width="12" height="12" fill="var(--surface-0)" stroke="var(--accent)" stroke-width="1.15"/>
+            <rect x="577.7" y="202.7" width="4.6" height="4.6" fill="var(--accent)"/>
+            <circle cx="472" cy="205" r="17.5" fill="var(--surface-0)" stroke="var(--accent)" stroke-width="1.15"/>
+            <text x="472" y="210" text-anchor="middle" font-family="Cambria Math, STIX Two Math, Georgia, serif" font-size="14.5" fill="var(--accent)">⟺</text>
+            <rect x="441" y="166" width="62" height="14" rx="2" fill="var(--surface-0)"/>
+            <text x="472" y="176" text-anchor="middle" font-family="var(--font-sans)" font-size="8.5" fill="var(--text-secondary)"><tspan>完备性 </tspan><tspan font-family="var(--font-mono)" fill="var(--accent)">→</tspan></text>
+            <rect x="441" y="229" width="62" height="14" rx="2" fill="var(--surface-0)"/>
+            <text x="472" y="239" text-anchor="middle" font-family="var(--font-sans)" font-size="8.5" fill="var(--text-secondary)"><tspan font-family="var(--font-mono)" fill="var(--accent)">←</tspan><tspan> 可靠性</tspan></text>
+          </g>
+
+          <g font-family="var(--font-mono)" font-size="7.8" fill="var(--text-muted)">
+            <text x="260" y="352">比例 1 : 1040 · 模块间距 8PX</text>
+            <g transform="translate(580, 344)">
+              <line x1="0" y1="6" x2="108" y2="6" stroke="var(--surface-4)" stroke-width="0.7"/>
+              <rect x="0" y="3.5" width="27" height="2.5" fill="var(--text-secondary)"/>
+              <rect x="54" y="3.5" width="27" height="2.5" fill="var(--text-secondary)"/>
+              <rect x="104" y="3.5" width="4" height="2.5" fill="var(--accent)"/>
+              <text x="0" y="15">0</text><text x="27" y="15" text-anchor="middle">16</text><text x="54" y="15" text-anchor="middle">32</text><text x="108" y="15" text-anchor="end">64</text>
+            </g>
+          </g>
+        </g>
+
+        <g font-family="var(--font-mono)" font-size="8" letter-spacing="0.1em" fill="var(--text-muted)">
+          <text x="24" y="388">Research Blog · 研究手记视觉系统</text>
+          <text x="472" y="388" text-anchor="middle">演示图版 · SPECIMEN PLATE</text>
+          <text x="704" y="388" text-anchor="end">ZEN 1.0 / 2026</text>
+        </g>
+
+        <g class="svg-grid-overlay" aria-hidden="true">
+          <rect x="24" y="38" width="48" height="334"/><rect x="81.5" y="38" width="48" height="334"/>
+          <rect x="139" y="38" width="48" height="334"/><rect x="196.5" y="38" width="43.5" height="334"/>
+          <rect x="254" y="38" width="48" height="334"/><rect x="311.5" y="38" width="48" height="334"/>
+          <rect x="369" y="38" width="48" height="334"/><rect x="426.5" y="38" width="48" height="334"/>
+          <rect x="484" y="38" width="48" height="334"/><rect x="541.5" y="38" width="48" height="334"/>
+          <rect x="599" y="38" width="48" height="334"/><rect x="656.5" y="38" width="47.5" height="334"/>
+          <line x1="240" y1="20" x2="240" y2="390" class="grid-spine"/>
+          <text x="132" y="54" text-anchor="middle" class="grid-label">4 COL · 信息脊柱</text>
+          <text x="472" y="54" text-anchor="middle" class="grid-label">8 COL · 几何图版</text>
+        </g>
+      </svg>
+    </figure>
+
+    <div class="principles">
+      <p><b>01</b><strong>留白作结构</strong><span>采用 4 : 8 非对称版式，负空间用来建立重心，正文与目录不加外框。</span></p>
+      <p><b>02</b><strong>圆与方对照</strong><span>圆域表示连续语义，方格表示离散证明，图形本身承担说明功能。</span></p>
+      <p><b>03</b><strong>单点陶土红</strong><span>每张图版只标一处关键等价或选中路径，红色面积控制在 3% 以内。</span></p>
+    </div>
+  </section>
+
+  <section id="foundation" class="section">
+    <div class="section-meta section-top">
+      <p class="eyebrow"><span>02 /</span> 色彩比例与字体规格</p>
+      <p class="eyebrow-en" id="palette-mode-label">GRAPHITE · 石墨黑</p>
+    </div>
+
+    <div class="ratio-block">
+      <div class="ratio-bar" aria-label="色彩面积比例：底纸 68%，表面层阶 20%，墨阶 9%，强调红 3%">
+        <div class="ratio-seg s-ground"></div>
+        <div class="ratio-seg s-surface"></div>
+        <div class="ratio-seg s-ink"></div>
+        <div class="ratio-seg s-accent"></div>
+      </div>
+      <div class="ratio-legend">
+        <span><i class="ratio-chip" style="background:var(--surface-0)"></i>68% 底纸 Ground</span>
+        <span><i class="ratio-chip" style="background:var(--surface-2)"></i>20% 层阶 Surface</span>
+        <span><i class="ratio-chip" style="background:var(--text-primary)"></i>9% 墨阶 Ink</span>
+        <span><i class="ratio-chip" style="background:var(--accent)"></i>3% 强调 Accent</span>
+      </div>
+    </div>
+
+    <div class="foundation">
+      <div>
+        <h3>色彩阶梯 / 动态同步 zen.css</h3>
+        <div class="swatches">
+          <div style="--swatch:var(--surface-0)"><i></i><b>底纸</b><code>#121213</code><em data-cr="bg">BASE</em></div>
+          <div style="--swatch:var(--surface-1)"><i></i><b>浮层</b><code>#171719</code><em data-cr="surface">L1</em></div>
+          <div style="--swatch:var(--surface-3)"><i></i><b>发丝线</b><code>#2C2C30</code><em data-cr="border">1.3:1</em></div>
+          <div style="--swatch:var(--text-primary)"><i></i><b>主墨</b><code>#EDEDEE</code><em data-cr="ink">16.0:1</em></div>
+          <div style="--swatch:var(--text-secondary)"><i></i><b>次墨</b><code>#AAAAB2</code><em data-cr="sec">8.1:1</em></div>
+          <div style="--swatch:var(--accent)"><i></i><b>陶土红</b><code>#DE8B82</code><em data-cr="accent">7.2:1</em></div>
+        </div>
+        <p class="note">切换右上角主题时，色块与色值直接从 <code>site/static/zen.css</code> 读取；高对比度模式与打印白纸黑字样式同源维护。</p>
+      </div>
+
+      <div class="type-spec">
+        <h3>字体与线宽 / 内容在前，编号在后</h3>
+        <div class="type-rung">
+          <div class="type-meta"><span>展示 · DISPLAY</span><span>32–48PX / -0.03EM</span></div>
+          <p class="type-display">研究手记 <span>/ 01</span></p>
+        </div>
+        <div class="type-rung">
+          <div class="type-meta"><span>正文 · CJK SANS</span><span>16–18PX / 1.95 LH</span></div>
+          <p class="type-body">长文与目录不加边框。正文栏最宽 700 px，每行约 38 个汉字，靠对齐、留白与细线建立层次。</p>
+        </div>
+        <div class="type-rung">
+          <div class="type-meta"><span>索引 · MONO</span><span>12–13PX / CASCADIA</span></div>
+          <p class="type-mono">2026.12.12 · <span>FIG. 02</span> · Γ ⊨ φ</p>
+        </div>
+        <div class="stroke-demo">
+          <div class="stroke-row"><span>辅助线</span><i class="stroke-line fine"></i><span>0.6 PT</span></div>
+          <div class="stroke-row"><span>主轮廓</span><i class="stroke-line strong"></i><span>1.0 PT</span></div>
+          <div class="stroke-row"><span>红焦点</span><i class="stroke-line accent"></i><span>1.4 PT</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rules">
+      <div><span>网格</span><strong>1040 / 700</strong><p>容器最宽 1040 px，文章正文列 700 px，旁留目录栏。</p></div>
+      <div><span>间距</span><strong>8 / 16 / 32 / 64</strong><p>采用 8 px 模块级差，精确图形安全边距约 8%。</p></div>
+      <div><span>线宽</span><strong>0.6 / 1.0 PT</strong><p>主轮廓稍强、辅助构造线偏细，缩略图下仍有重心。</p></div>
+      <div><span>强调</span><strong>一个焦点</strong><p>单张图版只标一处核心等价或选中路径。</p></div>
+    </div>
+  </section>
+
+  <section id="covers" class="section">
+    <div class="section-meta section-top">
+      <p class="eyebrow"><span>03 /</span> 原生 Typst 系列封面体系</p>
+      <p class="eyebrow-en">TYPST 0.15.1 · NO EXTERNAL PACKAGES</p>
+    </div>
+    <p class="section-intro">三套封面对应 <code>site/config.toml</code> 的三个主题分支，均由原生 Typst 源码离线编译为深浅两套 SVG，切换主题时自动同步。</p>
+
+    <div class="cover-triptych" role="tablist" aria-label="主题系列封面">
+      <button type="button" class="cover-card" role="tab" id="tab-agents" aria-selected="true" aria-controls="cover-detail" data-cover="agents">
+        <img data-svg-base="typst/covers/agents-skill-graphs" src="typst/covers/agents-skill-graphs-dark.svg" alt="系列封面 01：智能体与技能图谱，有向拓扑图上以陶土红标出一条可执行路径">
+      </button>
+      <button type="button" class="cover-card" role="tab" id="tab-learning" aria-selected="false" aria-controls="cover-detail" tabindex="-1" data-cover="learning">
+        <img data-svg-base="typst/covers/learning-decision" src="typst/covers/learning-decision-dark.svg" alt="系列封面 02：学习与决策，偏心等高线场与一条陶土红最优策略轨迹">
+      </button>
+      <button type="button" class="cover-card" role="tab" id="tab-representation" aria-selected="false" aria-controls="cover-detail" tabindex="-1" data-cover="representation">
+        <img data-svg-base="typst/covers/representation-abstraction" src="typst/covers/representation-abstraction-dark.svg" alt="系列封面 03：表示与抽象，三层等轴切片被一条垂直陶土红不变轴贯通">
+      </button>
+    </div>
+
+    <div id="cover-detail" class="cover-detail" role="tabpanel" aria-labelledby="tab-agents">
+      <div class="cover-detail-head">
+        <span id="cover-series" class="eyebrow">SERIES 01</span>
+        <h3 id="cover-title">智能体与技能图谱</h3>
+        <div class="cover-downloads">
+          <a id="cover-typ-link" href="typst/covers/agents-skill-graphs.typ" download>下载 .typ 源码 ↗</a>
+          <a id="cover-svg-link" href="typst/covers/agents-skill-graphs-dark.svg" download>下载当前 SVG ↗</a>
+        </div>
+      </div>
+      <dl class="cover-specs">
+        <div><dt>构图母题</dt><dd id="cover-motif">有向拓扑图。底图留弱坐标轴与点阵，节点按层次疏密分布。</dd></div>
+        <div><dt>红色约束</dt><dd id="cover-red">只高亮一条可执行路径与目标节点，旁支边与候选节点退为灰阶。</dd></div>
+        <div><dt>编译命令</dt><dd><code id="cover-cmd">typst compile --input theme=graphite typst/covers/agents-skill-graphs.typ cover.svg</code></dd></div>
+      </dl>
+    </div>
+
+    <details class="archive-box">
+      <summary>早期 AI 配图探索档案（Qwen Image 3.0 Pro 样图，保留原样） <span class="archive-toggle" aria-hidden="true">+</span></summary>
+      <div class="archive-grid">
+        <figure>
+          <img src="assets/semantic-field.png" alt="早期探索 01：语义场等高线与红色焦点">
+          <figcaption><span>PLATE 01</span> 语义场 · editorial</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/equivalence-plate.png" alt="早期探索 02：三个几何轮廓共享一条红色轴线">
+          <figcaption><span>PLATE 02</span> 等价关系 · concept</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/knowledge-strata-v2.png" alt="早期探索 03：层叠切片与右侧主体构图">
+          <figcaption><span>PLATE 03</span> 知识层叠 · cover</figcaption>
+        </figure>
+      </div>
+    </details>
+  </section>
+
+  <section id="reading" class="section">
+    <div class="section-meta section-top">
+      <p class="eyebrow"><span>04 /</span> 阅读页实景（演示版式）</p>
+      <p class="eyebrow-en">IN CONTEXT · 700PX MEASURE + MARGINALIA TOC</p>
+    </div>
+
+    <div class="reading-frame">
+      <div class="spread-grid-overlay" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="reading-nav">
+        <span class="brand"><span aria-hidden="true">/</span> Research Blog</span>
+        <span>研究笔记 · 系列 · 图谱</span>
+      </div>
+      <div class="reading-layout">
+        <article>
+          <p class="eyebrow">智能体与技能图谱 · 演示示例</p>
+          <h2>技能组合的行为等价判定</h2>
+          <div class="byline">2026.12.12 <span>·</span> 演示内容 <span>·</span> 约 6 分钟</div>
+          <p>两条技能链在可观测状态上满足双模拟关系 <span class="math-inline">π₁ ∼ π₂</span> 时，调度器可以在不改变外部契约的前提下替换底层实现<sup class="cite-inline">[1]</sup>。</p>
+          <figure class="article-figure">
+            <img data-svg-base="typst/blog-diagram" src="typst/blog-diagram-dark.svg" alt="原生 Typst 编译的 One-hot 编码矩阵示例图">
+            <figcaption><span>FIG. 01</span> 精确图表由原生 Typst 编译为 SVG，随页面主题匹配深浅配色（演示图例）。</figcaption>
+          </figure>
+          <p>精确的矩阵、算法流与公式交由可校验的代码出图，图像不替文字做完解释，只把需要核对的结构放到眼前。</p>
+          <blockquote>层次靠对齐、间距和细线建立，装饰不盖过正文。</blockquote>
+        </article>
+        <aside class="reading-toc" aria-label="演示目录">
+          <p class="toc-title">目录</p>
+          <ol>
+            <li>01 问题边界</li>
+            <li class="is-active">02 等价定义</li>
+            <li>03 替换条件</li>
+            <li>04 参考文献</li>
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section system-end">
+    <div>
+      <p class="eyebrow"><span>05 /</span> 维护与复用</p>
+      <h2>精确图形用 Typst，<br>样式参数回 ZEN.md。</h2>
+    </div>
+    <div class="workflow">
+      <p><b>01 / 独立封面源码</b><span>三套主题封面位于 <code>typst/covers/</code>，零外部依赖，支持 <code>--input theme=graphite</code> 与 <code>--input titled=false</code>。</span></p>
+      <p><b>02 / 同步设计变量</b><span>修改根目录 <code>ZEN.md</code> 后运行 <code>blogctl zen</code>，网站样式、主题与模板参数同步更新。</span></p>
+      <p><b>03 / 文章插图模板</b><span>空白 <code>.typ</code> 文件输入 <code>blogdiagram</code> 插入基础模板，构建站点时自动编译为 SVG。</span></p>
+      <a href="../../ZEN.md" download>查看 ZEN.md 规范 ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span><em>/</em> Research Blog · 研究手记</span>
+  <span>ZEN 1.0 / 2026</span>
+</footer>
+<script src="preview.js"></script>
+</body>
+</html>
