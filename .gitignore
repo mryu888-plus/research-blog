@@ -1,0 +1,53 @@
+# Rust
+target/
+
+# Build outputs
+output/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE & Agent local worktrees
+.vscode/*
+!.vscode/tasks.json
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Zola
+site/public/
+
+# Temporary
+*.tmp
+*.bak
+.tools/
+.work_nlu/
+*.log
+NUL
+FINAL_REPORT.md
+IMPLEMENTATION_REPORT.md
+site/content/**/article-manifest.json
+
+# Personal profile: demo/master source is tracked, generated output, private contact and custom variants are not.
+site/data/profile.json
+site/static/resume.pdf
+profile/contact.local.json
+profile/*.local.*
+profile/cv.*.typ
+profile/*.pdf
+
+# Local scratch: screenshots and PDF renders, may contain private data
+tmp/
+
+# Studio desktop app build artifacts
+apps/studio/node_modules/
+apps/studio/dist/
+apps/studio/src-tauri/gen/
