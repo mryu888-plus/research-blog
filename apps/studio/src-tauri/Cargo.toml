@@ -1,0 +1,23 @@
+[package]
+name = "blog-studio"
+version = "0.1.0"
+description = "Research Blog 桌面写作工作台"
+authors = ["Research Blog"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+name = "blog_studio_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+blog-site = { path = "../../../crates/blog-site" }
+blog-workbench = { path = "../../../crates/blog-workbench" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
