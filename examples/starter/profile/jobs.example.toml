@@ -1,0 +1,57 @@
+# 公开职位筛选示例配置（演示数据）。
+# 使用步骤：
+# 1. 将本文件复制为 profile/jobs.local.toml（已被 Git 忽略，不会随仓库提交）。
+# 2. 按个人方向修改关键词、地点与订阅源，把需要拉取的 [[sources]] 设为 enabled = true。
+# 3. 运行 blogctl jobs recommend 筛选公开职位，结果默认保存在 output/jobs/picks-YYYY-MM-DD.md。
+# 4. 针对单个岗位描述做证据匹配与变体生成时，运行：
+#    blogctl jobs match --file jd.txt --scaffold <slug>
+
+# 优先加权的技术或领域关键词（与博客文章、profile/cv.typ 证据库共同计分）
+focus_keywords = [
+  "Rust",
+  "Typst",
+  "Markdown",
+  "编译器",
+  "静态分析",
+  "技术写作",
+]
+
+# 包含以下词条的职位会被直接排除
+exclude_keywords = [
+  "销售",
+  "电话客服",
+]
+
+# 期望工作地点；留空数组表示不限地点。
+# 示例：locations = ["远程", "Remote", "北京", "上海", "深圳"]
+locations = []
+
+# 公开结构化职位源示例（默认全部关闭，按需在 profile/jobs.local.toml 中开启）
+
+# Greenhouse 公开职位看板：https://boards-api.greenhouse.io/v1/boards/{board}/jobs?content=true
+[[sources]]
+enabled = false
+name = "Example Greenhouse"
+kind = "greenhouse"
+board = "example-board-token"
+
+# Lever 公开职位列表：https://api.lever.co/v0/postings/{company}?mode=json
+[[sources]]
+enabled = false
+name = "Example Lever"
+kind = "lever"
+company = "example-company"
+
+# 标准 RSS 2.0 或 Atom XML 职位订阅源
+[[sources]]
+enabled = false
+name = "Example RSS Feed"
+kind = "rss"
+url = "https://example.org/jobs/feed.xml"
+
+# 本地 JSON 职位快照文件（路径相对于站点根目录，支持职位数组或 {"jobs": [...]}）
+[[sources]]
+enabled = false
+name = "Local Jobs Snapshot"
+kind = "json_file"
+path = "output/jobs/sample-feed.json"

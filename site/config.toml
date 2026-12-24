@@ -1,0 +1,34 @@
+base_url = "https://mryu888-plus.github.io/research-blog/"
+title = "Research Blog"
+description = "面向公式、Typst 图形与文献笔记的静态博客与简历管理方案（演示站点）。"
+default_language = "zh"
+
+compile_sass = true
+build_search_index = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+taxonomies = [{name = "tags", feed = true}]
+
+[markdown]
+render_emoji = false
+insert_anchor_links = "heading"
+
+[markdown.highlighting]
+style = "inline"
+theme = "ayu-dark"
+
+[extra]
+profile_enabled = true
+author = "演示作者"
+enable_katex = true
+agent_endpoint = ""
+topic_tree = [
+  { id = "workflow", label = "研究工作流", children = [{ tag = "writing" }, { tag = "typst" }, { tag = "design" }] },
+]
+
+[extra.tag_labels]
+writing = "写作"
+typst = "Typst 图形"
+design = "设计"
+
+[extra.tag_descriptions]
