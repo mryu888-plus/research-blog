@@ -1,0 +1,18 @@
+[package]
+name = "blog-workbench"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+blog-site = { path = "../blog-site" }
+chrono = { workspace = true }
+hex = { workspace = true }
+regex = "1"
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+toml = "0.8"
+unicode-normalization = "0.1"
+ureq = { version = "2", default-features = false, features = ["tls", "proxy-from-env"] }

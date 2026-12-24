@@ -1,0 +1,10 @@
+[package]
+name = "blog-build"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+blog-ir = { path = "../blog-ir" }
+anyhow = { workspace = true }
+tantivy = { workspace = true }
+tantivy-jieba = { workspace = true }
